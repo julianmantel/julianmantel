@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Perfil en LinkedIn</title>
+<desc id="d">Perfil en LinkedIn</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1F33"/><stop offset="1" stop-color="#0F2A44"/></linearGradient>
+<clipPath id="clip"><rect width="236" height="48" rx="14"/></clipPath>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 Z" fill="#74ACDF"/></marker>
+</defs>
+<style>
+text{font-family:'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif}
+.serif{font-family:Georgia, 'Iowan Old Style', 'Times New Roman', serif}
+
+</style>
+
+<rect x="1.5" y="1.5" width="233" height="45" rx="22.5" fill="#0B1F33" stroke="#74ACDF" stroke-width="2"/><text x="118.0" y="30" font-size="17" font-weight="700" fill="#EAF2F8" text-anchor="middle">Perfil en LinkedIn</text>
+</svg>

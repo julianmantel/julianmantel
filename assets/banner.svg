@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Julián Mantel, analista de sistemas y desarrollador backend .NET</title>
+<desc id="d">Disponible para nuevas oportunidades en Paraná, Entre Ríos, Argentina. APIs con C# y ASP.NET Core, interfaces con Blazor y React, IA aplicada con RAG y servidores MCP.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1F33"/><stop offset="1" stop-color="#0F2A44"/></linearGradient>
+<clipPath id="clip"><rect width="880" height="300" rx="14"/></clipPath>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 Z" fill="#74ACDF"/></marker>
+</defs>
+<style>
+text{font-family:'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif}
+.serif{font-family:Georgia, 'Iowan Old Style', 'Times New Roman', serif}
+
+</style>
+<rect width="880" height="300" rx="14" fill="url(#bg)"/>
+<g clip-path="url(#clip)"><g><path d="M-440,250 Q-385.0,241 -330.0,250 T-220.0,250 T-110.0,250 T0.0,250 T110.0,250 T220.0,250 T330.0,250 T440.0,250 T550.0,250 T660.0,250 T770.0,250 T880.0,250 T990.0,250 T1100.0,250 T1210.0,250 T1320.0,250" fill="none" stroke="#74ACDF" stroke-opacity="0.55" stroke-width="2.2"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-220 0" dur="16s" repeatCount="indefinite"/></g><g><path d="M-330,264 Q-275.0,253 -220.0,264 T-110.0,264 T0.0,264 T110.0,264 T220.0,264 T330.0,264 T440.0,264 T550.0,264 T660.0,264 T770.0,264 T880.0,264 T990.0,264 T1100.0,264 T1210.0,264 T1320.0,264" fill="none" stroke="#74ACDF" stroke-opacity="0.38" stroke-width="2"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-220 0" dur="22s" repeatCount="indefinite"/></g><g><path d="M-400,278 Q-345.0,269 -290.0,278 T-180.0,278 T-70.0,278 T40.0,278 T150.0,278 T260.0,278 T370.0,278 T480.0,278 T590.0,278 T700.0,278 T810.0,278 T920.0,278 T1030.0,278 T1140.0,278 T1250.0,278" fill="none" stroke="#74ACDF" stroke-opacity="0.26" stroke-width="2"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-220 0" dur="28s" repeatCount="indefinite"/></g><g><path d="M-300,292 Q-245.0,280 -190.0,292 T-80.0,292 T30.0,292 T140.0,292 T250.0,292 T360.0,292 T470.0,292 T580.0,292 T690.0,292 T800.0,292 T910.0,292 T1020.0,292 T1130.0,292 T1240.0,292" fill="none" stroke="#74ACDF" stroke-opacity="0.18" stroke-width="2"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-220 0" dur="34s" repeatCount="indefinite"/></g></g>
+<circle cx="56" cy="40" r="5" fill="#F6B40E" opacity="0"><animate attributeName="r" values="5;16" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="56" cy="40" r="5" fill="#F6B40E"/>
+<text x="72" y="46" font-size="17" fill="#A9BDD0">Disponible para nuevas oportunidades</text>
+<text x="832" y="46" font-size="17" fill="#A9BDD0" text-anchor="end">Argentina</text>
+<text class="serif" x="46" y="130" font-size="62" font-weight="700" fill="#EAF2F8" letter-spacing="-0.5">Julián Mantel</text>
+<text x="48" y="172" font-size="25" fill="#EAF2F8">Analista de Sistemas y desarrollador backend .NET</text>
+<text x="48" y="214" font-size="23" font-weight="600" fill="#F6B40E" opacity="1">APIs con C# y ASP.NET Core<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="9s" begin="0s" repeatCount="indefinite"/></text><text x="48" y="214" font-size="23" font-weight="600" fill="#F6B40E" opacity="0">Interfaces con Blazor y React<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="9s" begin="3s" repeatCount="indefinite"/></text><text x="48" y="214" font-size="23" font-weight="600" fill="#F6B40E" opacity="0">IA aplicada: RAG y servidores MCP<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="9s" begin="6s" repeatCount="indefinite"/></text>
+</svg>
