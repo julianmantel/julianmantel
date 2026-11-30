@@ -34,6 +34,6 @@ Servidor MCP no oficial, de solo lectura, que permite a Claude, Cursor o VS Code
 | --- | --- | --- |
 | Licenciatura en Sistemas de Información | UADER, Facultad de Ciencia y Tecnología | mar 2022 - en curso (estudiante avanzado) |
 | Analista en Sistemas | UADER, Facultad de Ciencia y Tecnología | mar 2022 - may 2026 |
-| 
+
 
 
